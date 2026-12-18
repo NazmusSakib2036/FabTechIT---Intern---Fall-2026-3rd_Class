@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 960" fill="none">
+  <rect width="800" height="960" fill="#F4F0EA"/>
+  <rect x="60" y="60" width="680" height="840" rx="24" fill="#EAE4DA"/>
+  <circle cx="400" cy="430" r="140" fill="#DCD4C7"/>
+  <path d="M335 450 L400 365 L465 450 L440 485 H360 Z" fill="#B8AA96"/>
+  <text x="400" y="640" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#6B655D" letter-spacing="4">AURELIA</text>
+</svg>
